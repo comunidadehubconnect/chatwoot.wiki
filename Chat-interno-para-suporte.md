@@ -1,4 +1,4 @@
-Confira como ativar e usar todos os recursos do Chatwoot! Confira nessa páginacomo ativar o chat interno para suporte a seus clientes!
+Confira como ativar e usar todos os recursos do Chatwoot! Confira nessa página como **ativar o chat interno para suporte a seus clientes!**
 
 Primeiro vamos criar um nova caixa de entrada (invox) do tipo Website. Assim que criado a caixa de entrada, será exebido um script da seguinte forma:
 
