@@ -17,3 +17,6 @@ Para ter certeza que relamente está ativado, vai no Dashborad do Agent, clique 
 ![image](https://github.com/cwmkt/chatwoot/assets/34479816/9e0967aa-1a9d-4cc8-9608-62d6e7949d8d)
 
 Ao clicar nessa opção irá abrir a janela de bate-papo internamente na plataforma.
+
+![image](https://github.com/cwmkt/chatwoot/assets/34479816/c810b70f-4974-4088-bf15-256f470ecd26)
+
