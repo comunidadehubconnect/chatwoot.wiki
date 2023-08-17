@@ -1,0 +1,1 @@
+Confira como ativar e usar todos os recursos do Chatwoot!
